@@ -1,0 +1,45 @@
+# 👨‍💻 Portfólio — Matheus Rocha de Oliveira
+
+Meu portfólio pessoal de desenvolvedor: apresentação, formação, habilidades
+e projetos — tudo em uma única página.
+
+## O que tem na página
+
+- **Hero** com apresentação e links de contato
+- **Sobre mim**: formação e o que estou estudando
+- **Projetos** com filtro por categoria:
+  - 🍕 **PizzAI** — recomendador inteligente de pizzas
+  - 🍕 **Pizza Lucrativa** — curso online de pizza, do preparo ao lucro
+  - 🧒 **Mundo Encantado Kids** — canal infantil de música animada 3D
+  - 🤝 **Instituto MR** — projeto social e aplicativo de doações
+- **Habilidades** e tecnologias que uso
+- **Contato**: GitHub e Instagram
+
+## Tecnologias
+
+- HTML5, CSS3 e JavaScript puro (sem frameworks)
+- Layout responsivo, pensado primeiro para o celular
+- 100% front-end: abre no navegador, sem servidor
+
+## Como rodar
+
+1. Baixe ou clone este repositório
+2. Abra o arquivo `index.html` no navegador
+
+Ou publique no GitHub Pages: Settings → Pages → Deploy from branch.
+
+## Estrutura
+
+```
+portfolio/
+├── index.html   # Página completa (interface, estilo e lógica em um só arquivo)
+└── README.md    # Esta documentação
+```
+
+## Autor
+
+Matheus Rocha de Oliveira — programador em formação, com foco em
+inteligência artificial. Três Corações, Minas Gerais.
+
+- GitHub: https://github.com/matheusrdo-dev
+- Instagram: https://instagram.com/matheusrocha.dev
