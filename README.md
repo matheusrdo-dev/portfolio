@@ -12,6 +12,7 @@ e projetos — tudo em uma única página.
   - 🧒 **Mundo Encantado Kids** — canal infantil de música animada 3D
   - 🤝 **Instituto MR** — projeto social e aplicativo de doações
   - 🎵 **Onda Sonora** — aplicativo de música estilo Spotify, com servidor próprio no ar
+  - 💰 **Meu Controle Financeiro** — aplicativo de receitas e despesas com saldo e gráfico por categoria
 - **Habilidades** e tecnologias que uso
 - **Contato**: GitHub e Instagram
 
