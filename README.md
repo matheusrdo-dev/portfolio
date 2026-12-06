@@ -9,7 +9,6 @@ e projetos — tudo em uma única página.
 - **Sobre mim**: formação e o que estou estudando
 - **Projetos** com filtro por categoria:
   - 🍕 **PizzAI** — recomendador inteligente de pizzas
-  - 🍕 **Pizza Lucrativa** — curso online de pizza, do preparo ao lucro
   - 🧒 **Mundo Encantado Kids** — canal infantil de música animada 3D
   - 🤝 **Instituto MR** — projeto social e aplicativo de doações
 - **Habilidades** e tecnologias que uso
