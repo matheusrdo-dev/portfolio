@@ -13,6 +13,7 @@ e projetos — tudo em uma única página.
   - 🤝 **Instituto MR** — projeto social e aplicativo de doações
   - 🎵 **Onda Sonora** — aplicativo de música estilo Spotify, com servidor próprio no ar
   - 💰 **Meu Controle Financeiro** — aplicativo de receitas e despesas com saldo e gráfico por categoria
+  - 🎮 **Corrida Espacial** — jogo arcade retrô futurista com obstáculos, pontuação, dificuldade progressiva e ranking ([jogar agora](https://muse.ai/s/corrida-espacial-iz6xrf00nwgxu/fS1SNrqdty0Cx79Bepnlh6Yvuvanoh0ebKLtclYHkWY))
 - **Habilidades** e tecnologias que uso
 - **Contato**: GitHub e Instagram
 
